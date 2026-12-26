@@ -1,0 +1,11 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local settings
+.env
+.env.*
+!.env.example
+
+# Debug logs
+*.log
